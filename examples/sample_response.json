@@ -1,0 +1,23 @@
+{
+  "id": "80ce30c53c16e6ede735f123ef6e32361bfc7b22",
+  "seatbid": [
+    {
+      "bid": [
+        {
+          "id": "1",
+          "impid": "1",
+          "price": 2.50,
+          "adid": "creative-123",
+          "adm": "<div style='width:300px;height:250px;background:#4a90e2;color:white;display:flex;align-items:center;justify-content:center;font-family:Arial;font-size:24px;'>Sample Ad Creative</div>",
+          "crid": "creative-123",
+          "w": 300,
+          "h": 250,
+          "nurl": "https://example.com/win?price=${AUCTION_PRICE}",
+          "burl": "https://example.com/billing?price=${AUCTION_PRICE}"
+        }
+      ],
+      "seat": "your-bidder-name"
+    }
+  ],
+  "cur": "USD"
+}

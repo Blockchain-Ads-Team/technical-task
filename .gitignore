@@ -1,0 +1,4 @@
+# Keep the assessment repo clean
+.DS_Store
+Thumbs.db
+*.swp
